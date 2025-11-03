@@ -29,9 +29,11 @@
 
       * Open Archicad.
       * Go to the Add-On Manager.
-      * Load the following files:
-          * `addon/AddOnCommandTest.apx`
-          * `addon/Browser_Control.apx`
+      * Load the .apx files in addon
+      * note: if you activate archicad 29 commercial or educational version, please refer to `addon/mdid`, if you run in demo mode, please refer to `addon/no_mdid`
+          * `AddOnCommandTest.apx`
+          * `Browser_Control.apx`
+    
 
 4.  **Create a new project** in Archicad.
 
@@ -156,7 +158,7 @@ The core logic of the Archicad Add-On is defined by the following files and func
 │   ├── AddOnCommandTest/   # Source for the "Create Wall" command
 │   └── Browser_Control/    # Source for the web browser control add-on
 ├── test/                 # Python test scripts for the Archicad API
-├── ArchiCAD_python_test.py
+├── addon                  #.apx addon files
 ├── run.py                # Main script to launch the web application
 ├── requirements.txt      # Python dependencies for the virtual environment
 └── README.md
